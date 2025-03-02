@@ -147,6 +147,6 @@ Feel free to contribute by reporting bugs, suggesting new features, or helping w
 
 ## License
 
-This project is licensed under the MIT License - see the [[LICENSE](https://chatgpt.com/c/LICENSE)](LICENSE) file for details.
+This project is licensed under the MIT License - see the (LICENSE) file for details.
 
 ---
